@@ -1,0 +1,813 @@
+{
+ "city": "dallas",
+ "name": "Dallas",
+ "date": "2026-12-31",
+ "cards": [
+  {
+   "slot": "local_weather",
+   "level": "city",
+   "rule": "forecast",
+   "card": {
+    "city": "Dallas",
+    "hours": [
+     {
+      "hour": 0,
+      "temp_f": 47.4,
+      "feels_f": 41.5,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 13.2,
+      "cloud": 0,
+      "code": 0,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 1,
+      "temp_f": 46.5,
+      "feels_f": 40.0,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 15.4,
+      "cloud": 1,
+      "code": 0,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 2,
+      "temp_f": 46.3,
+      "feels_f": 40.1,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 14.8,
+      "cloud": 0,
+      "code": 0,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 3,
+      "temp_f": 45.6,
+      "feels_f": 40.5,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 13.2,
+      "cloud": 0,
+      "code": 0,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 4,
+      "temp_f": 44.7,
+      "feels_f": 39.7,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 11.2,
+      "cloud": 4,
+      "code": 0,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 5,
+      "temp_f": 44.0,
+      "feels_f": 38.8,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 13.4,
+      "cloud": 6,
+      "code": 0,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 6,
+      "temp_f": 45.9,
+      "feels_f": 41.1,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 14.8,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 7,
+      "temp_f": 48.1,
+      "feels_f": 43.5,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 13.2,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 8,
+      "temp_f": 48.7,
+      "feels_f": 43.7,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 21.0,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 9,
+      "temp_f": 51.5,
+      "feels_f": 46.5,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 28.2,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 10,
+      "temp_f": 55.7,
+      "feels_f": 51.1,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 28.6,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 11,
+      "temp_f": 58.8,
+      "feels_f": 54.6,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 24.8,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 12,
+      "temp_f": 60.3,
+      "feels_f": 56.4,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 23.5,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 13,
+      "temp_f": 61.4,
+      "feels_f": 57.1,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 21.9,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 14,
+      "temp_f": 62.5,
+      "feels_f": 58.3,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 21.5,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 15,
+      "temp_f": 63.0,
+      "feels_f": 58.9,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 21.7,
+      "cloud": 81,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 16,
+      "temp_f": 63.0,
+      "feels_f": 59.4,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 22.1,
+      "cloud": 73,
+      "code": 2,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 17,
+      "temp_f": 62.1,
+      "feels_f": 59.2,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 22.8,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 18,
+      "temp_f": 58.4,
+      "feels_f": 56.3,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 15.2,
+      "cloud": 72,
+      "code": 2,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 19,
+      "temp_f": 55.9,
+      "feels_f": 54.3,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 16.6,
+      "cloud": 1,
+      "code": 0,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 20,
+      "temp_f": 55.3,
+      "feels_f": 53.6,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 17.2,
+      "cloud": 3,
+      "code": 0,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 21,
+      "temp_f": 55.2,
+      "feels_f": 53.4,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 17.2,
+      "cloud": 21,
+      "code": 1,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 22,
+      "temp_f": 54.0,
+      "feels_f": 51.9,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 15.2,
+      "cloud": 37,
+      "code": 1,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 23,
+      "temp_f": 53.5,
+      "feels_f": 50.9,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 13.4,
+      "cloud": 72,
+      "code": 2,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     }
+    ],
+    "condition": "overcast",
+    "forecast_from": "Open-Meteo",
+    "middle_line": {
+     "kind": "what_its_like",
+     "text": "Dry, warmest around 3 PM, gusts to 29 mph."
+    },
+    "why_it_matters": "Wind makes it feel colder than the number."
+   }
+  },
+  {
+   "slot": "outfit",
+   "level": "city",
+   "rule": "panel_pick",
+   "card": {
+    "kind": "wear",
+    "name": "Outfit of the day",
+    "accent": "#C99F8B",
+    "style": "smart casual",
+    "subline": "49°F at 8 AM · 63°F by 3 PM · dry",
+    "items": [
+     {
+      "slot": "outer",
+      "name": "Wool jacket",
+      "color": "olive",
+      "hex": "#737555"
+     },
+     {
+      "slot": "top",
+      "name": "Fine knit",
+      "color": "cream",
+      "hex": "#E3D8C3"
+     },
+     {
+      "slot": "bottom",
+      "name": "Chinos",
+      "color": "navy",
+      "hex": "#36435A"
+     },
+     {
+      "slot": "shoes",
+      "name": "Suede ankle boots",
+      "color": "tan",
+      "hex": "#AE8A65",
+      "statement": true
+     }
+    ],
+    "situation": "shed",
+    "day": [
+     {
+      "hour": 8,
+      "time": "8 AM",
+      "temp": "49°F",
+      "icon": "cloud",
+      "note": "jacket on"
+     },
+     {
+      "hour": 12,
+      "time": "noon",
+      "temp": "60°F",
+      "icon": "cloud",
+      "note": "lose the jacket"
+     },
+     {
+      "hour": 19,
+      "time": "7 PM",
+      "temp": "56°F",
+      "icon": "moon",
+      "note": "no jacket needed"
+     }
+    ],
+    "display": "Tan suede ankle boots",
+    "headline": "Wear it with olive wool jacket, fine knit and chinos",
+    "piece": {
+     "id": "suede-chelsea",
+     "type": "footwear",
+     "color": "tan",
+     "fabric": "suede",
+     "silhouette": "slim, elastic sides",
+     "name": "Tan suede ankle boots",
+     "flair": "dust-proof by being dust-colored",
+     "sponsor": null
+    },
+    "kind_of_day": "cold_gray",
+    "photo": {
+     "id": "unsplash:BzvEOP7xTv0",
+     "source": "unsplash",
+     "title": "pair of brown shoes",
+     "image_url": "https://images.unsplash.com/photo-1571860375746-1402a3613baa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTcxNjA0fDB8MXxzZWFyY2h8OHx8YnJvd24lMjBzdWVkZSUyMGFua2xlJTIwYm9vdHN8ZW58MXwxfHx8MTc5ODA3ODI5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+     "page_url": "https://unsplash.com/photos/pair-of-brown-shoes-BzvEOP7xTv0?utm_source=wildsky&utm_medium=referral",
+     "license": "Unsplash License",
+     "license_name": "Unsplash License",
+     "license_url": "https://unsplash.com/license",
+     "credit": "Paulo Silva · Unsplash",
+     "author": "Paulo Silva",
+     "author_url": "https://unsplash.com/@onevagabond?utm_source=wildsky&utm_medium=referral",
+     "download_location": "https://api.unsplash.com/photos/BzvEOP7xTv0/download?ixid=M3wxMTcxNjA0fDB8MXxzZWFyY2h8OHx8YnJvd24lMjBzdWVkZSUyMGFua2xlJTIwYm9vdHN8ZW58MXwxfHx8MTc5ODA3ODI5NHww",
+     "taken": "2019-10-23",
+     "kind": "photo",
+     "label": "Similar style",
+     "match": 7,
+     "taste": 7,
+     "from_library": true
+    },
+    "line": {
+     "voice": "editor",
+     "name": "The Fashion Editor",
+     "text": "Tan suede ankle boots, on a day with no rain at all. Finally, a forecast that has read the care label.",
+     "from": "fresh"
+    }
+   }
+  },
+  {
+   "slot": "history",
+   "level": "world",
+   "rule": "history_bank",
+   "card": {
+    "year": 1907,
+    "level": "world",
+    "category": "culture",
+    "headline_number": {
+     "value": 1907,
+     "unit": "year",
+     "display": "1907",
+     "source_url": "https://en.wikipedia.org/wiki/Times_Square_Ball"
+    },
+    "headline": "A ball drops in Times Square",
+    "subline": "on this day, December 31",
+    "middle_line": {
+     "kind": "relatable",
+     "text": "It was iron and wood, lit by 100 light bulbs."
+    },
+    "why_it_matters": "A billion people now watch it fall.",
+    "sources": [
+     {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Times_Square_Ball"
+     }
+    ],
+    "photo": {
+     "id": "unsplash:pHMNRYy6TQk",
+     "page_url": "https://unsplash.com/photos/a-city-street-filled-with-traffic-and-tall-buildings-pHMNRYy6TQk?utm_source=wildsky&utm_medium=referral",
+     "license": "Unsplash License",
+     "credit": "stevosdisposable · Unsplash",
+     "author_url": "https://unsplash.com/@stevosdisposable?utm_source=wildsky&utm_medium=referral",
+     "url": "https://images.unsplash.com/photo-1642873694822-ccdd23267aa0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTcxNjA0fDB8MXxzZWFyY2h8M3x8dGltZXMlMjBzcXVhcmUlMjBuZXclMjB5ZWFyfGVufDF8MXx8fDE3OTgwNTI0NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+     "image_url": "https://images.unsplash.com/photo-1642873694822-ccdd23267aa0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTcxNjA0fDB8MXxzZWFyY2h8M3x8dGltZXMlMjBzcXVhcmUlMjBuZXclMjB5ZWFyfGVufDF8MXx8fDE3OTgwNTI0NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+     "label": "Times Square today",
+     "score": 8.5
+    }
+   }
+  },
+  {
+   "slot": "visual",
+   "level": "world",
+   "rule": "chart_wins",
+   "card": {
+    "id": "bank-data-space-launches",
+    "kind": "data",
+    "category": "space",
+    "headline_number": {
+     "value": 4510,
+     "unit": "objects",
+     "display": "4,510",
+     "source_url": "https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space"
+    },
+    "headline": "objects were launched into space in 2025",
+    "subline": "in 1957 it was two",
+    "middle_line": {
+     "kind": "relatable",
+     "text": "That is about 12 a day, every day of the year.",
+     "source_url": "https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space"
+    },
+    "why_it_matters": "Phones, maps and forecasts lean on an increasingly crowded sky.",
+    "context": "Objects launched into space per year, one bar per year since 1957",
+    "chart": {
+     "alt": "objects were launched into space in 2025",
+     "note": "Objects launched into space per year, one bar per year since 1957",
+     "form": "stripes",
+     "tall": true,
+     "data": [
+      {
+       "year": 1957,
+       "value": 2.0
+      },
+      {
+       "year": 1958,
+       "value": 8.0
+      },
+      {
+       "year": 1959,
+       "value": 14.0
+      },
+      {
+       "year": 1960,
+       "value": 20.0
+      },
+      {
+       "year": 1961,
+       "value": 38.0
+      },
+      {
+       "year": 1962,
+       "value": 77.0
+      },
+      {
+       "year": 1963,
+       "value": 71.0
+      },
+      {
+       "year": 1964,
+       "value": 107.0
+      },
+      {
+       "year": 1965,
+       "value": 161.0
+      },
+      {
+       "year": 1966,
+       "value": 145.0
+      },
+      {
+       "year": 1967,
+       "value": 159.0
+      },
+      {
+       "year": 1968,
+       "value": 140.0
+      },
+      {
+       "year": 1969,
+       "value": 138.0
+      },
+      {
+       "year": 1970,
+       "value": 130.0
+      },
+      {
+       "year": 1971,
+       "value": 156.0
+      },
+      {
+       "year": 1972,
+       "value": 134.0
+      },
+      {
+       "year": 1973,
+       "value": 138.0
+      },
+      {
+       "year": 1974,
+       "value": 128.0
+      },
+      {
+       "year": 1975,
+       "value": 158.0
+      },
+      {
+       "year": 1976,
+       "value": 158.0
+      },
+      {
+       "year": 1977,
+       "value": 137.0
+      },
+      {
+       "year": 1978,
+       "value": 165.0
+      },
+      {
+       "year": 1979,
+       "value": 124.0
+      },
+      {
+       "year": 1980,
+       "value": 130.0
+      },
+      {
+       "year": 1981,
+       "value": 158.0
+      },
+      {
+       "year": 1982,
+       "value": 145.0
+      },
+      {
+       "year": 1983,
+       "value": 154.0
+      },
+      {
+       "year": 1984,
+       "value": 163.0
+      },
+      {
+       "year": 1985,
+       "value": 165.0
+      },
+      {
+       "year": 1986,
+       "value": 134.0
+      },
+      {
+       "year": 1987,
+       "value": 135.0
+      },
+      {
+       "year": 1988,
+       "value": 145.0
+      },
+      {
+       "year": 1989,
+       "value": 139.0
+      },
+      {
+       "year": 1990,
+       "value": 170.0
+      },
+      {
+       "year": 1991,
+       "value": 137.0
+      },
+      {
+       "year": 1992,
+       "value": 130.0
+      },
+      {
+       "year": 1993,
+       "value": 108.0
+      },
+      {
+       "year": 1994,
+       "value": 123.0
+      },
+      {
+       "year": 1995,
+       "value": 105.0
+      },
+      {
+       "year": 1996,
+       "value": 100.0
+      },
+      {
+       "year": 1997,
+       "value": 152.0
+      },
+      {
+       "year": 1998,
+       "value": 157.0
+      },
+      {
+       "year": 1999,
+       "value": 129.0
+      },
+      {
+       "year": 2000,
+       "value": 121.0
+      },
+      {
+       "year": 2001,
+       "value": 86.0
+      },
+      {
+       "year": 2002,
+       "value": 96.0
+      },
+      {
+       "year": 2003,
+       "value": 88.0
+      },
+      {
+       "year": 2004,
+       "value": 74.0
+      },
+      {
+       "year": 2005,
+       "value": 72.0
+      },
+      {
+       "year": 2006,
+       "value": 95.0
+      },
+      {
+       "year": 2007,
+       "value": 111.0
+      },
+      {
+       "year": 2008,
+       "value": 109.0
+      },
+      {
+       "year": 2009,
+       "value": 125.0
+      },
+      {
+       "year": 2010,
+       "value": 121.0
+      },
+      {
+       "year": 2011,
+       "value": 129.0
+      },
+      {
+       "year": 2012,
+       "value": 134.0
+      },
+      {
+       "year": 2013,
+       "value": 210.0
+      },
+      {
+       "year": 2014,
+       "value": 241.0
+      },
+      {
+       "year": 2015,
+       "value": 222.0
+      },
+      {
+       "year": 2016,
+       "value": 221.0
+      },
+      {
+       "year": 2017,
+       "value": 456.0
+      },
+      {
+       "year": 2018,
+       "value": 452.0
+      },
+      {
+       "year": 2019,
+       "value": 586.0
+      },
+      {
+       "year": 2020,
+       "value": 1274.0
+      },
+      {
+       "year": 2021,
+       "value": 1814.0
+      },
+      {
+       "year": 2022,
+       "value": 2479.0
+      },
+      {
+       "year": 2023,
+       "value": 2903.0
+      },
+      {
+       "year": 2024,
+       "value": 2849.0
+      },
+      {
+       "year": 2025,
+       "value": 4510.0
+      }
+     ],
+     "marks": [],
+     "today_label": "2025: 4,510"
+    },
+    "sources": [
+     {
+      "url": "https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space",
+      "name": "OWID"
+     }
+    ],
+    "numbers": [
+     {
+      "value": 2,
+      "unit": "objects",
+      "source_url": "https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space"
+     }
+    ],
+    "date_tie": {
+     "type": "latest_reading",
+     "date": null,
+     "evidence": "Objects launched into space per year, one bar per year since 1957"
+    },
+    "level": "world",
+    "topic": "space-launches",
+    "scores": {
+     "chart": 9,
+     "surprise": 7.5
+    }
+   }
+  }
+ ]
+}
