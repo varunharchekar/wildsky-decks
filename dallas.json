@@ -1,7 +1,7 @@
 {
  "city": "dallas",
  "name": "Dallas",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "cards": [
   {
    "slot": "local_weather",
@@ -12,24 +12,11 @@
     "hours": [
      {
       "hour": 0,
-      "temp_f": 56.3,
-      "feels_f": 54.9,
+      "temp_f": 59.4,
+      "feels_f": 59.3,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 13.9,
-      "cloud": 1,
-      "code": 0,
-      "rain_chance": null,
-      "uv": null,
-      "daylight": false
-     },
-     {
-      "hour": 1,
-      "temp_f": 55.7,
-      "feels_f": 53.8,
-      "rain_in": 0,
-      "snow_in": 0,
-      "gust_mph": 13.6,
+      "gust_mph": 11.0,
       "cloud": 4,
       "code": 0,
       "rain_chance": null,
@@ -37,64 +24,77 @@
       "daylight": false
      },
      {
-      "hour": 2,
-      "temp_f": 55.3,
-      "feels_f": 53.5,
+      "hour": 1,
+      "temp_f": 60.7,
+      "feels_f": 60.8,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 13.2,
-      "cloud": 1,
-      "code": 0,
+      "gust_mph": 14.8,
+      "cloud": 100,
+      "code": 3,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": false
+     },
+     {
+      "hour": 2,
+      "temp_f": 64.0,
+      "feels_f": 66.5,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 15.7,
+      "cloud": 100,
+      "code": 3,
       "rain_chance": null,
       "uv": null,
       "daylight": false
      },
      {
       "hour": 3,
-      "temp_f": 54.9,
-      "feels_f": 53.3,
+      "temp_f": 66.1,
+      "feels_f": 69.4,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 11.9,
-      "cloud": 29,
-      "code": 1,
+      "gust_mph": 20.4,
+      "cloud": 100,
+      "code": 3,
       "rain_chance": null,
       "uv": null,
       "daylight": false
      },
      {
       "hour": 4,
-      "temp_f": 54.1,
-      "feels_f": 52.6,
+      "temp_f": 65.5,
+      "feels_f": 68.8,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 11.2,
-      "cloud": 2,
-      "code": 0,
+      "gust_mph": 17.2,
+      "cloud": 100,
+      "code": 3,
       "rain_chance": null,
       "uv": null,
       "daylight": false
      },
      {
       "hour": 5,
-      "temp_f": 54.1,
-      "feels_f": 52.7,
+      "temp_f": 65.7,
+      "feels_f": 68.5,
       "rain_in": 0,
       "snow_in": 0,
       "gust_mph": 11.2,
-      "cloud": 45,
-      "code": 1,
+      "cloud": 100,
+      "code": 3,
       "rain_chance": null,
       "uv": null,
       "daylight": false
      },
      {
       "hour": 6,
-      "temp_f": 56.4,
-      "feels_f": 56.0,
+      "temp_f": 65.7,
+      "feels_f": 68.2,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 10.7,
+      "gust_mph": 12.1,
       "cloud": 100,
       "code": 3,
       "rain_chance": null,
@@ -103,11 +103,11 @@
      },
      {
       "hour": 7,
-      "temp_f": 58.5,
-      "feels_f": 58.8,
+      "temp_f": 65.6,
+      "feels_f": 67.8,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 13.0,
+      "gust_mph": 17.4,
       "cloud": 100,
       "code": 3,
       "rain_chance": null,
@@ -116,12 +116,12 @@
      },
      {
       "hour": 8,
-      "temp_f": 59.8,
-      "feels_f": 60.8,
+      "temp_f": 65.9,
+      "feels_f": 67.8,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 11.9,
-      "cloud": 100,
+      "gust_mph": 21.0,
+      "cloud": 83,
       "code": 3,
       "rain_chance": null,
       "uv": null,
@@ -129,11 +129,11 @@
      },
      {
       "hour": 9,
-      "temp_f": 63.3,
-      "feels_f": 63.9,
+      "temp_f": 67.7,
+      "feels_f": 68.7,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 20.4,
+      "gust_mph": 22.1,
       "cloud": 100,
       "code": 3,
       "rain_chance": null,
@@ -142,11 +142,24 @@
      },
      {
       "hour": 10,
-      "temp_f": 66.6,
-      "feels_f": 66.1,
+      "temp_f": 69.5,
+      "feels_f": 70.9,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 18.3,
+      "gust_mph": 20.8,
+      "cloud": 75,
+      "code": 2,
+      "rain_chance": null,
+      "uv": null,
+      "daylight": true
+     },
+     {
+      "hour": 11,
+      "temp_f": 71.3,
+      "feels_f": 71.8,
+      "rain_in": 0,
+      "snow_in": 0,
+      "gust_mph": 21.7,
       "cloud": 100,
       "code": 3,
       "rain_chance": null,
@@ -154,26 +167,13 @@
       "daylight": true
      },
      {
-      "hour": 11,
-      "temp_f": 69.0,
-      "feels_f": 67.8,
-      "rain_in": 0,
-      "snow_in": 0,
-      "gust_mph": 17.2,
-      "cloud": 81,
-      "code": 3,
-      "rain_chance": null,
-      "uv": null,
-      "daylight": true
-     },
-     {
       "hour": 12,
-      "temp_f": 70.8,
-      "feels_f": 69.5,
+      "temp_f": 73.2,
+      "feels_f": 72.0,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 16.8,
-      "cloud": 55,
+      "gust_mph": 21.3,
+      "cloud": 58,
       "code": 2,
       "rain_chance": null,
       "uv": null,
@@ -181,25 +181,25 @@
      },
      {
       "hour": 13,
-      "temp_f": 71.4,
-      "feels_f": 70.3,
+      "temp_f": 74.7,
+      "feels_f": 72.4,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 15.9,
-      "cloud": 71,
-      "code": 2,
+      "gust_mph": 24.4,
+      "cloud": 100,
+      "code": 3,
       "rain_chance": null,
       "uv": null,
       "daylight": true
      },
      {
       "hour": 14,
-      "temp_f": 73.2,
-      "feels_f": 72.1,
+      "temp_f": 76.0,
+      "feels_f": 72.6,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 15.4,
-      "cloud": 36,
+      "gust_mph": 25.1,
+      "cloud": 38,
       "code": 1,
       "rain_chance": null,
       "uv": null,
@@ -207,64 +207,64 @@
      },
      {
       "hour": 15,
-      "temp_f": 74.0,
-      "feels_f": 73.0,
+      "temp_f": 75.5,
+      "feels_f": 72.0,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 15.0,
-      "cloud": 13,
-      "code": 0,
+      "gust_mph": 26.4,
+      "cloud": 50,
+      "code": 2,
       "rain_chance": null,
       "uv": null,
       "daylight": true
      },
      {
       "hour": 16,
-      "temp_f": 73.1,
-      "feels_f": 72.1,
+      "temp_f": 74.7,
+      "feels_f": 71.4,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 15.7,
-      "cloud": 28,
-      "code": 1,
+      "gust_mph": 25.9,
+      "cloud": 12,
+      "code": 0,
       "rain_chance": null,
       "uv": null,
       "daylight": true
      },
      {
       "hour": 17,
-      "temp_f": 71.1,
-      "feels_f": 70.3,
+      "temp_f": 73.6,
+      "feels_f": 71.5,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 17.2,
-      "cloud": 42,
-      "code": 1,
+      "gust_mph": 25.1,
+      "cloud": 56,
+      "code": 2,
       "rain_chance": null,
       "uv": null,
       "daylight": true
      },
      {
       "hour": 18,
-      "temp_f": 67.3,
-      "feels_f": 67.0,
+      "temp_f": 70.9,
+      "feels_f": 68.3,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 17.7,
-      "cloud": 34,
-      "code": 1,
+      "gust_mph": 26.2,
+      "cloud": 17,
+      "code": 0,
       "rain_chance": null,
       "uv": null,
       "daylight": false
      },
      {
       "hour": 19,
-      "temp_f": 64.2,
-      "feels_f": 64.3,
+      "temp_f": 69.2,
+      "feels_f": 66.9,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 14.1,
-      "cloud": 6,
+      "gust_mph": 21.0,
+      "cloud": 15,
       "code": 0,
       "rain_chance": null,
       "uv": null,
@@ -272,37 +272,37 @@
      },
      {
       "hour": 20,
-      "temp_f": 62.1,
-      "feels_f": 62.4,
+      "temp_f": 68.2,
+      "feels_f": 65.5,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 14.3,
-      "cloud": 3,
-      "code": 0,
+      "gust_mph": 24.4,
+      "cloud": 100,
+      "code": 3,
       "rain_chance": null,
       "uv": null,
       "daylight": false
      },
      {
       "hour": 21,
-      "temp_f": 60.3,
-      "feels_f": 60.8,
+      "temp_f": 66.7,
+      "feels_f": 64.9,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 14.3,
-      "cloud": 4,
-      "code": 0,
+      "gust_mph": 20.4,
+      "cloud": 28,
+      "code": 1,
       "rain_chance": null,
       "uv": null,
       "daylight": false
      },
      {
       "hour": 22,
-      "temp_f": 58.7,
-      "feels_f": 58.7,
+      "temp_f": 64.2,
+      "feels_f": 61.9,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 12.3,
+      "gust_mph": 21.3,
       "cloud": 3,
       "code": 0,
       "rain_chance": null,
@@ -311,12 +311,12 @@
      },
      {
       "hour": 23,
-      "temp_f": 57.9,
-      "feels_f": 57.4,
+      "temp_f": 63.1,
+      "feels_f": 60.9,
       "rain_in": 0,
       "snow_in": 0,
-      "gust_mph": 11.0,
-      "cloud": 3,
+      "gust_mph": 28.6,
+      "cloud": 14,
       "code": 0,
       "rain_chance": null,
       "uv": null,
@@ -327,8 +327,9 @@
     "forecast_from": "Open-Meteo",
     "middle_line": {
      "kind": "what_its_like",
-     "text": "Dry, warmest around 3 PM."
-    }
+     "text": "Dry, warmest around 2 PM, gusts to 29 mph."
+    },
+    "why_it_matters": "Wind makes it feel colder than the number."
    }
   },
   {
@@ -340,7 +341,7 @@
     "name": "Outfit of the day",
     "accent": "#C99F8B",
     "style": "smart casual",
-    "subline": "60°F at 8 AM · 74°F by 3 PM · dry",
+    "subline": "66°F at 8 AM · 76°F by 2 PM · dry",
     "items": [
      {
       "slot": "outer",
@@ -350,10 +351,9 @@
      },
      {
       "slot": "top",
-      "name": "Cotton knit polo",
-      "color": "clay",
-      "hex": "#B98470",
-      "statement": true
+      "name": "Knit polo",
+      "color": "navy",
+      "hex": "#36435A"
      },
      {
       "slot": "bottom",
@@ -363,73 +363,111 @@
      },
      {
       "slot": "shoes",
-      "name": "Loafers",
-      "color": "tan",
-      "hex": "#AE8A65"
+      "name": "Leather western boots",
+      "color": "brown",
+      "hex": "#6B4E3B",
+      "statement": true
      }
     ],
-    "situation": "shed",
+    "situation": "layer",
     "day": [
      {
       "hour": 8,
       "time": "8 AM",
-      "temp": "60°F",
+      "temp": "66°F",
       "icon": "cloud",
       "note": "blazer on"
      },
      {
-      "hour": 14,
-      "time": "2 PM",
+      "hour": 12,
+      "time": "noon",
       "temp": "73°F",
       "icon": "partly",
-      "note": "lose the blazer"
+      "note": "keep it on"
      },
      {
-      "hour": 17,
-      "time": "5 PM",
-      "temp": "71°F",
-      "icon": "partly",
-      "note": "blazer on"
+      "hour": 19,
+      "time": "7 PM",
+      "temp": "69°F",
+      "icon": "moon",
+      "note": "keep it on"
      }
     ],
-    "display": "Clay cotton knit polo",
-    "headline": "Wear it with unlined navy blazer, light chinos and loafers",
+    "display": "Brown leather western boots",
+    "headline": "Wear it with navy unlined blazer, sand light chinos and navy knit polo",
     "piece": {
-     "id": "cotton-polo",
-     "type": "knit",
-     "color": "clay",
-     "fabric": "cotton",
-     "silhouette": "open collar, straight",
-     "name": "Clay cotton knit polo",
-     "flair": "patio weather, properly dressed",
+     "id": "western-boots",
+     "type": "footwear",
+     "color": "brown",
+     "fabric": "leather",
+     "silhouette": "pointed toe, stacked heel",
+     "name": "Brown leather western boots",
+     "flair": "stacked heels and a pointed toe",
      "sponsor": null
     },
     "kind_of_day": "mild",
     "photo": {
-     "id": "unsplash:pi7z_rS3jPI",
+     "id": "unsplash:K7TBc13v8oM",
      "source": "unsplash",
-     "title": "Man standing on bridge overlooking venetian canal",
-     "image_url": "https://images.unsplash.com/photo-1756673673541-1bf42898ac5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTcxNjA0fDB8MXxzZWFyY2h8Nnx8bWFuJTIwY2xheSUyMGNvdHRvbiUyMGtuaXQlMjBwb2xvfGVufDF8MXx8fDE3OTgxMTc2MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-     "page_url": "https://unsplash.com/photos/man-standing-on-bridge-overlooking-venetian-canal-pi7z_rS3jPI?utm_source=wildsky&utm_medium=referral",
+     "title": "pair of brown cowboy boots",
+     "image_url": "https://images.unsplash.com/photo-1553385363-6d4790dbd976?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTcxNjA0fDB8MXxzZWFyY2h8MXx8YnJvd24lMjBsZWF0aGVyJTIwd2VzdGVybiUyMGJvb3RzfGVufDF8MXx8fDE3OTg4MjM0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+     "page_url": "https://unsplash.com/photos/pair-of-brown-cowboy-boots-K7TBc13v8oM?utm_source=wildsky&utm_medium=referral",
      "license": "Unsplash License",
      "license_name": "Unsplash License",
      "license_url": "https://unsplash.com/license",
-     "credit": "Karsten Winegeart · Unsplash",
-     "author": "Karsten Winegeart",
-     "author_url": "https://unsplash.com/@_karsten?utm_source=wildsky&utm_medium=referral",
-     "download_location": "https://api.unsplash.com/photos/pi7z_rS3jPI/download?ixid=M3wxMTcxNjA0fDB8MXxzZWFyY2h8Nnx8bWFuJTIwY2xheSUyMGNvdHRvbiUyMGtuaXQlMjBwb2xvfGVufDF8MXx8fDE3OTgxMTc2MjR8MA",
-     "taken": "2025-08-31",
+     "credit": "Will Porada · Unsplash",
+     "author": "Will Porada",
+     "author_url": "https://unsplash.com/@will0629?utm_source=wildsky&utm_medium=referral",
+     "download_location": "https://api.unsplash.com/photos/K7TBc13v8oM/download?ixid=M3wxMTcxNjA0fDB8MXxzZWFyY2h8MXx8YnJvd24lMjBsZWF0aGVyJTIwd2VzdGVybiUyMGJvb3RzfGVufDF8MXx8fDE3OTg4MjM0ODJ8MA",
+     "taken": "2019-03-23",
      "kind": "photo",
      "label": "Similar style",
-     "match": 8,
-     "taste": 8,
-     "from_library": true
+     "match": 7,
+     "taste": 7,
+     "from_library": true,
+     "garment": {
+      "box": [
+       0.09,
+       0.08,
+       0.91,
+       0.86
+      ]
+     },
+     "crop": null
     },
     "line": {
-     "voice": "gossip_columnist",
-     "name": "The Gossip Columnist",
-     "text": "Seen at 2 PM: a clay knit polo, blazer nowhere in sight. At 73 degrees, sources call the split amicable. They reunite at 5.",
-     "from": "fresh"
+     "voice": "",
+     "name": "",
+     "text": ""
+    },
+    "statement_piece": {
+     "name": "Brown boots",
+     "type": "boots",
+     "colour_hex": "#6B4E3B"
+    },
+    "pairs": [
+     {
+      "name": "Navy unlined blazer",
+      "type": "blazer",
+      "colour_hex": "#36435A",
+      "from_photo": false
+     },
+     {
+      "name": "Sand light chinos",
+      "type": "chinos",
+      "colour_hex": "#CBB593",
+      "from_photo": false
+     },
+     {
+      "name": "Navy knit polo",
+      "type": "polo",
+      "colour_hex": "#36435A",
+      "from_photo": false
+     }
+    ],
+    "garment_point": {
+     "x": 0.33,
+     "y": 0.79
     }
    }
   },
@@ -438,601 +476,469 @@
    "level": "world",
    "rule": "history_bank",
    "card": {
-    "year": 1898,
+    "year": 1959,
     "level": "world",
-    "category": "cities",
+    "category": "space",
     "headline_number": {
-     "value": 1898,
+     "value": 1959,
      "unit": "year",
-     "display": "1898",
-     "source_url": "https://en.wikipedia.org/wiki/City_of_Greater_New_York"
+     "display": "1959",
+     "source_url": "https://en.wikipedia.org/wiki/Luna_1"
     },
-    "headline": "Five boroughs become one New York City",
-    "subline": "on this day, January 1",
+    "headline": "Luna 1 leaves Earth for the Moon and misses",
+    "subline": "on this day, January 2",
     "middle_line": {
      "kind": "relatable",
-     "text": "Brooklyn had been the fourth-largest city in America."
+     "text": "It sailed past and became the first craft to orbit the Sun."
     },
-    "why_it_matters": "It is why one city has five boroughs.",
+    "why_it_matters": "The first trip to the Moon was a near miss that still made history.",
     "sources": [
      {
       "name": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/City_of_Greater_New_York"
+      "url": "https://en.wikipedia.org/wiki/Luna_1"
      }
     ],
     "photo": {
-     "id": "commons:21594567",
-     "page_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_-_01.jpg",
-     "license": "CC BY-SA",
-     "credit": "Carlos Delgado / Wikimedia Commons",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Brooklyn_Bridge_-_01.jpg/1920px-Brooklyn_Bridge_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Brooklyn_Bridge_-_01.jpg/1920px-Brooklyn_Bridge_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "label": "The Brooklyn Bridge",
-     "score": 8.5
+     "id": "nasa:iss066e086973",
+     "page_url": "https://images.nasa.gov/details/iss066e086973",
+     "license": "PD",
+     "credit": "NASA / JSC",
+     "url": "https://images-assets.nasa.gov/image/iss066e086973/iss066e086973~large.jpg",
+     "image_url": "https://images-assets.nasa.gov/image/iss066e086973/iss066e086973~large.jpg",
+     "label": "The Moon, seen from Earth orbit",
+     "score": 8
     }
    }
   },
   {
    "slot": "visual",
-   "level": "world",
+   "level": "country",
    "rule": "chart_wins",
    "card": {
-    "id": "bank-data-whaling",
+    "id": "bank-data-us-child-survival",
     "kind": "data",
-    "category": "nature",
+    "category": "people",
     "headline_number": {
-     "value": 1085,
-     "unit": "whales",
-     "display": "1,085",
-     "source_url": "https://ourworldindata.org/grapher/whale-catch"
+     "value": 0.65,
+     "unit": "%",
+     "display": "1 in 154",
+     "source_url": "https://ourworldindata.org/grapher/child-mortality"
     },
-    "headline": "whales were caught in 2024, down from 82,194 in 1964",
-    "subline": "world, 2024",
+    "headline": "US children die before age five; in 1934 it was 1 in 13",
+    "subline": "United States, 2024",
     "middle_line": {
-     "kind": "last_time",
-     "text": "The catch peaked within living memory, in 1964.",
-     "source_url": "https://ourworldindata.org/grapher/whale-catch"
+     "kind": "relatable",
+     "text": "In 1934, a classroom of 26 had already lost two.",
+     "source_url": "https://ourworldindata.org/grapher/child-mortality"
     },
-    "why_it_matters": "Most countries simply stopped, and many whales are coming back.",
-    "context": "Whales caught worldwide, one bar per year since 1900",
+    "why_it_matters": "Vaccines, antibiotics and safer births did this in one lifetime.",
+    "context": "Share of US children who die before age five, one bar per year since 1933",
     "chart": {
-     "alt": "whales were caught in 2024, down from 82,194 in 1964",
-     "note": "Whales caught worldwide, one bar per year since 1900",
+     "alt": "US children die before age five; in 1934 it was 1 in 13",
+     "note": "Share of US children who die before age five, one bar per year since 1933",
      "form": "stripes",
      "tall": true,
      "data": [
       {
-       "year": 1900,
-       "value": 1651.0
-      },
-      {
-       "year": 1901,
-       "value": 2251.0
-      },
-      {
-       "year": 1902,
-       "value": 2951.0
-      },
-      {
-       "year": 1903,
-       "value": 3437.0
-      },
-      {
-       "year": 1904,
-       "value": 4549.0
-      },
-      {
-       "year": 1905,
-       "value": 4821.0
-      },
-      {
-       "year": 1906,
-       "value": 4621.0
-      },
-      {
-       "year": 1907,
-       "value": 6946.0
-      },
-      {
-       "year": 1908,
-       "value": 9038.0
-      },
-      {
-       "year": 1909,
-       "value": 11837.0
-      },
-      {
-       "year": 1910,
-       "value": 17204.0
-      },
-      {
-       "year": 1911,
-       "value": 22388.0
-      },
-      {
-       "year": 1912,
-       "value": 25136.0
-      },
-      {
-       "year": 1913,
-       "value": 25276.0
-      },
-      {
-       "year": 1914,
-       "value": 24336.0
-      },
-      {
-       "year": 1915,
-       "value": 20580.0
-      },
-      {
-       "year": 1916,
-       "value": 12550.0
-      },
-      {
-       "year": 1917,
-       "value": 8818.0
-      },
-      {
-       "year": 1918,
-       "value": 10285.0
-      },
-      {
-       "year": 1919,
-       "value": 10984.0
-      },
-      {
-       "year": 1920,
-       "value": 14416.0
-      },
-      {
-       "year": 1921,
-       "value": 10892.0
-      },
-      {
-       "year": 1922,
-       "value": 17735.0
-      },
-      {
-       "year": 1923,
-       "value": 16431.0
-      },
-      {
-       "year": 1924,
-       "value": 20420.0
-      },
-      {
-       "year": 1925,
-       "value": 27393.0
-      },
-      {
-       "year": 1926,
-       "value": 26675.0
-      },
-      {
-       "year": 1927,
-       "value": 25601.0
-      },
-      {
-       "year": 1928,
-       "value": 30773.0
-      },
-      {
-       "year": 1929,
-       "value": 38764.0
-      },
-      {
-       "year": 1930,
-       "value": 48415.0
-      },
-      {
-       "year": 1931,
-       "value": 12777.0
-      },
-      {
-       "year": 1932,
-       "value": 28308.0
-      },
-      {
        "year": 1933,
-       "value": 31239.0
+       "value": 7.31
       },
       {
        "year": 1934,
-       "value": 39316.0
+       "value": 7.97
       },
       {
        "year": 1935,
-       "value": 39383.0
+       "value": 7.53
       },
       {
        "year": 1936,
-       "value": 49729.0
+       "value": 7.6
       },
       {
        "year": 1937,
-       "value": 63958.0
+       "value": 7.36
       },
       {
        "year": 1938,
-       "value": 48794.0
+       "value": 6.96
       },
       {
        "year": 1939,
-       "value": 41364.0
+       "value": 6.29
       },
       {
        "year": 1940,
-       "value": 22413.0
+       "value": 6.19
       },
       {
        "year": 1941,
-       "value": 11049.0
+       "value": 6.04
       },
       {
        "year": 1942,
-       "value": 10021.0
+       "value": 5.48
       },
       {
        "year": 1943,
-       "value": 11078.0
+       "value": 5.37
       },
       {
        "year": 1944,
-       "value": 9364.0
+       "value": 5.03
       },
       {
        "year": 1945,
-       "value": 18743.0
+       "value": 4.83
       },
       {
        "year": 1946,
-       "value": 33696.0
+       "value": 4.67
       },
       {
        "year": 1947,
-       "value": 43945.0
+       "value": 4.28
       },
       {
        "year": 1948,
-       "value": 47423.0
+       "value": 3.98
       },
       {
        "year": 1949,
-       "value": 49252.0
+       "value": 3.87
       },
       {
        "year": 1950,
-       "value": 49692.0
+       "value": 3.76
       },
       {
        "year": 1951,
-       "value": 62913.0
+       "value": 3.66
       },
       {
        "year": 1952,
-       "value": 49363.0
+       "value": 3.56
       },
       {
        "year": 1953,
-       "value": 52138.0
+       "value": 3.47
       },
       {
        "year": 1954,
-       "value": 62652.0
+       "value": 3.38
       },
       {
        "year": 1955,
-       "value": 62235.0
+       "value": 3.3
       },
       {
        "year": 1956,
-       "value": 60014.0
+       "value": 3.23
       },
       {
        "year": 1957,
-       "value": 67956.0
+       "value": 3.17
       },
       {
        "year": 1958,
-       "value": 71228.0
+       "value": 3.11
       },
       {
        "year": 1959,
-       "value": 75591.0
+       "value": 3.06
       },
       {
        "year": 1960,
-       "value": 79464.0
+       "value": 3.01
       },
       {
        "year": 1961,
-       "value": 74639.0
+       "value": 2.95
       },
       {
        "year": 1962,
-       "value": 66775.0
+       "value": 2.89
       },
       {
        "year": 1963,
-       "value": 76911.0
+       "value": 2.83
       },
       {
        "year": 1964,
-       "value": 82194.0
+       "value": 2.77
       },
       {
        "year": 1965,
-       "value": 71780.0
+       "value": 2.71
       },
       {
        "year": 1966,
-       "value": 70501.0
+       "value": 2.64
       },
       {
        "year": 1967,
-       "value": 64239.0
+       "value": 2.57
       },
       {
        "year": 1968,
-       "value": 56752.0
+       "value": 2.49
       },
       {
        "year": 1969,
-       "value": 59315.0
+       "value": 2.41
       },
       {
        "year": 1970,
-       "value": 53126.0
+       "value": 2.33
       },
       {
        "year": 1971,
-       "value": 52753.0
+       "value": 2.24
       },
       {
        "year": 1972,
-       "value": 41816.0
+       "value": 2.15
       },
       {
        "year": 1973,
-       "value": 41706.0
+       "value": 2.06
       },
       {
        "year": 1974,
-       "value": 43235.0
+       "value": 1.97
       },
       {
        "year": 1975,
-       "value": 35041.0
+       "value": 1.88
       },
       {
        "year": 1976,
-       "value": 31276.0
+       "value": 1.79
       },
       {
        "year": 1977,
-       "value": 24729.0
+       "value": 1.71
       },
       {
        "year": 1978,
-       "value": 21986.0
+       "value": 1.63
       },
       {
        "year": 1979,
-       "value": 17982.0
+       "value": 1.56
       },
       {
        "year": 1980,
-       "value": 14321.0
+       "value": 1.5
       },
       {
        "year": 1981,
-       "value": 13722.0
+       "value": 1.44
       },
       {
        "year": 1982,
-       "value": 12536.0
+       "value": 1.39
       },
       {
        "year": 1983,
-       "value": 11193.0
+       "value": 1.34
       },
       {
        "year": 1984,
-       "value": 8669.0
+       "value": 1.3
       },
       {
        "year": 1985,
-       "value": 4969.0
+       "value": 1.27
       },
       {
        "year": 1986,
-       "value": 6727.0
+       "value": 1.24
       },
       {
        "year": 1987,
-       "value": 1856.0
+       "value": 1.21
       },
       {
        "year": 1988,
-       "value": 669.0
+       "value": 1.19
       },
       {
        "year": 1989,
-       "value": 718.0
+       "value": 1.16
       },
       {
        "year": 1990,
-       "value": 663.0
+       "value": 1.12
       },
       {
        "year": 1991,
-       "value": 645.0
+       "value": 1.09
       },
       {
        "year": 1992,
-       "value": 625.0
+       "value": 1.05
       },
       {
        "year": 1993,
-       "value": 750.0
+       "value": 1.01
       },
       {
        "year": 1994,
-       "value": 880.0
+       "value": 0.98
       },
       {
        "year": 1995,
-       "value": 1119.0
+       "value": 0.95
       },
       {
        "year": 1996,
-       "value": 1211.0
+       "value": 0.92
       },
       {
        "year": 1997,
-       "value": 1383.0
+       "value": 0.89
       },
       {
        "year": 1998,
-       "value": 1516.0
+       "value": 0.87
       },
       {
        "year": 1999,
-       "value": 1508.0
+       "value": 0.86
       },
       {
        "year": 2000,
-       "value": 1360.0
+       "value": 0.84
       },
       {
        "year": 2001,
-       "value": 1555.0
+       "value": 0.83
       },
       {
        "year": 2002,
-       "value": 1702.0
+       "value": 0.82
       },
       {
        "year": 2003,
-       "value": 1793.0
+       "value": 0.81
       },
       {
        "year": 2004,
-       "value": 1706.0
+       "value": 0.81
       },
       {
        "year": 2005,
-       "value": 2319.0
+       "value": 0.8
       },
       {
        "year": 2006,
-       "value": 1859.0
+       "value": 0.79
       },
       {
        "year": 2007,
-       "value": 1996.0
+       "value": 0.77
       },
       {
        "year": 2008,
-       "value": 1974.0
+       "value": 0.76
       },
       {
        "year": 2009,
-       "value": 1877.0
+       "value": 0.75
       },
       {
        "year": 2010,
-       "value": 1567.0
+       "value": 0.73
       },
       {
        "year": 2011,
-       "value": 1555.0
+       "value": 0.72
       },
       {
        "year": 2012,
-       "value": 1331.0
+       "value": 0.7
       },
       {
        "year": 2013,
-       "value": 1658.0
+       "value": 0.69
       },
       {
        "year": 2014,
-       "value": 1492.0
+       "value": 0.68
       },
       {
        "year": 2015,
-       "value": 1722.0
+       "value": 0.68
       },
       {
        "year": 2016,
-       "value": 1500.0
+       "value": 0.67
       },
       {
        "year": 2017,
-       "value": 1407.0
+       "value": 0.66
       },
       {
        "year": 2018,
-       "value": 1573.0
+       "value": 0.65
       },
       {
        "year": 2019,
-       "value": 1152.0
+       "value": 0.65
       },
       {
        "year": 2020,
-       "value": 1225.0
+       "value": 0.65
       },
       {
        "year": 2021,
-       "value": 1316.0
+       "value": 0.65
       },
       {
        "year": 2022,
-       "value": 1372.0
+       "value": 0.65
       },
       {
        "year": 2023,
-       "value": 1220.0
+       "value": 0.65
       },
       {
        "year": 2024,
-       "value": 1085.0
+       "value": 0.65
       }
      ],
      "marks": [
       {
-       "year": 1964,
-       "label": "1964: 82,194"
+       "year": 1934,
+       "label": "1934: 1 in 13"
       }
      ],
-     "today_label": "2024: 1,085"
+     "today_label": "2024: 1 in 154"
     },
     "sources": [
      {
-      "url": "https://ourworldindata.org/grapher/whale-catch",
+      "url": "https://ourworldindata.org/grapher/child-mortality",
       "name": "OWID"
      }
     ],
     "numbers": [
      {
-      "value": 82194,
-      "unit": "whales",
-      "source_url": "https://ourworldindata.org/grapher/whale-catch"
+      "value": 7.97,
+      "unit": "%",
+      "source_url": "https://ourworldindata.org/grapher/child-mortality"
      }
     ],
     "date_tie": {
      "type": "latest_reading",
      "date": null,
-     "evidence": "Whales caught worldwide, one bar per year since 1900"
+     "evidence": "Share of US children who die before age five, one bar per year since 1933"
     },
-    "level": "world",
-    "topic": "whaling",
+    "level": "country",
+    "topic": "us-child-survival",
     "scores": {
-     "chart": 9,
-     "surprise": 7.5
+     "chart": 8.5,
+     "surprise": 6.5
     }
    }
   }
